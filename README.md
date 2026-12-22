@@ -10,7 +10,7 @@ This utility was developed to streamline data preprocessing for phylogenetic ana
 
 Sample identifiers generated during bioinformatic analyses often need to be replaced with meaningful taxon labels before downstream phylogenetic analyses. This script automates the renaming process while preserving the sequence alignment.
 
-ipyradで処理済のRADデータを用いた分子系統解析の前処理として、サンプル名の置換作業を自動化・効率化するために用意した。
+ipyradで処理済のRADデータを用いた分子系統解析の前処理として、サンプル名の置換作業を自動化・効率化するためにスクリプトを作った。
 
 ## Features
 
